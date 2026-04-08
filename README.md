@@ -198,16 +198,3 @@ Generated plots are saved to `results/`:
 
 ---
 
-## Future Work
-
-- [ ] Deep Q-Network (DQN) for continuous state representation
-- [ ] Multi-intersection coordination
-- [ ] Real-world traffic data integration
-- [ ] Dueling / Double DQN variants
-- [ ] Visualisation dashboard
-
----
-
-## License
-
-MIT License – see [LICENSE](LICENSE) for details.
