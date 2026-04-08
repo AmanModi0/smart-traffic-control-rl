@@ -1,10 +1,10 @@
-# 🚦 RL Traffic Signal Control
+# RL Traffic Signal Control
 
 A reinforcement learning agent that learns to control a 4-way traffic intersection using **tabular Q-learning**. The agent significantly outperforms a naive fixed-timer controller by dynamically responding to real-time queue imbalances.
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [How It Works](#how-it-works)
@@ -148,9 +148,9 @@ It also prints a summary in the terminal:
 ========== Q-TABLE SUMMARY ==========
   Shape        : (8, 8, 8, 8, 2)
   Total states : 4096
-  Max Q-value  : ...
-  Min Q-value  : ...
-  Mean Q-value : ...
+  Max Q-value  : 4.4330
+  Min Q-value  : -301.8664
+  Mean Q-value : -11.9761
 ======================================
 ```
 
@@ -166,12 +166,10 @@ pytest test_environment.py -v
 
 After 2500 training episodes the RL agent consistently outperforms the fixed-timer baseline:
 
-| Metric             | Fixed Timer | RL Agent |
-|--------------------|-------------|----------|
-| Avg waiting cost   | ~XXXX       | ~XXXX    |
-| Improvement        | —           | **~XX%** |
-
-*(Replace with your actual numbers after running `evaluate.py`.)*
+| Metric             |     Fixed Timer    |      RL Agent     |
+|--------------------|--------------------|-------------------|
+| Avg waiting cost   |  6548.35 (±458.62) | 3493.34 (±315.20) |
+| Improvement        |          —         |     **46.65%**    |
 
 Generated plots are saved to `results/`:
 
